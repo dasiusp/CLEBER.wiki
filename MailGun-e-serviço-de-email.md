@@ -1,0 +1,5 @@
+Para podermos enviar os certificados emitidos por email, contratamos o serviço da [MailGun](https://mailgun.com). A plataforma possui um tier gratuito de 10.000 emails por mês, o que é mais do que suficiente para o CLEBER no momento.
+
+Para enviar emails, é necessário fazer uma requisição à API do Mailgun. A documentação da API é bem completa, e pode ser encontrada [aqui](https://documentation.mailgun.com/en/latest/).
+
+Para poder enviar os emails, será necessário ter a chave privada do Mailgun disponível. Por motivos de segurança, ela estará disponível apenas à aplicação, através do [serviço de configurações da Google Cloud](https://cloud.google.com/deployment-manager/runtime-configurator/reference/rest/). A chave privada estará disponível em alguma variável, que estará especificada no código.
